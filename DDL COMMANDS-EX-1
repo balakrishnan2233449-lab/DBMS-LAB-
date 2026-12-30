@@ -1,0 +1,2 @@
+//DDL command 
+create table student(rollnumber number(5),name varchar(20));
