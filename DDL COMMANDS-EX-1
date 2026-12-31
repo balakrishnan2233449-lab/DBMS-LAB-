@@ -1,2 +1,9 @@
 //DDL command 
 create table student(rollnumber number(5),name varchar(20));
+desc student;
+
+drop student;
+desc student;
+
+truncate student;
+
